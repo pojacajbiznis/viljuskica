@@ -1,0 +1,642 @@
+<!DOCTYPE html>
+<html lang="sr">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>VILJUŠKICA | Tradicionalna Srpska Kuhinja</title>
+    <meta name="description"
+        content="Viljuškica - Autentična srpska kuhinja u srcu Niša. Tradicionalna jela, domaća atmosfera i kvalitetni sastojci.">
+
+    <!-- Google Fonts -->
+    <link
+        href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@700;900&family=Open+Sans:wght@400;600;700&display=swap"
+        rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header id="main-header">
+        <div class="container">
+            <a href="#" class="logo">
+                <img src="viljuskica-logo.avif" alt="Viljuškica Logo">
+            </a>
+
+            <nav id="nav-menu">
+                <ul>
+                    <li><a href="#hero">Početna</a></li>
+                    <li><a href="#menu">Meni</a></li>
+                    <li><a href="#about">O nama</a></li>
+                    <li><a href="#delivery">Dostava</a></li>
+                    <li><a href="#contact">Kontakt</a></li>
+                </ul>
+            </nav>
+
+            <div class="hamburger" id="hamburger">
+                <i class="fas fa-bars"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero fade-in" id="hero">
+        <div class="container">
+            <div class="hero-content">
+                <h1>VILJUŠKICA</h1>
+                <h2>Tradicionalna Srpska Kuhinja</h2>
+                <p>Gde ukus tradicije susreće savremenu atmosferu</p>
+                <div class="hero-buttons">
+                    <a href="#menu" class="btn primary">Pogledaj Meni</a>
+                    <a href="#delivery" class="btn secondary">Naruči Odmah</a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features fade-in">
+        <div class="container">
+            <div class="features-grid">
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-utensils"></i>
+                    </div>
+                    <h3>Tradicionalna Jela</h3>
+                    <p>Autentični recepti i domaći sastojci</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-heart"></i>
+                    </div>
+                    <h3>Spremamo sa Ljubavlju</h3>
+                    <p>Svako jelo je pripremljeno sa pažnjom</p>
+                </div>
+                <div class="feature-item">
+                    <div class="feature-icon">
+                        <i class="fas fa-home"></i>
+                    </div>
+                    <h3>Domaća Atmosfera</h3>
+                    <p>Ugodno okruženje za vaš užitak</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Menu Section -->
+    <section class="menu fade-in" id="menu">
+        <div class="container">
+            <h2>Naš Meni</h2>
+
+            <div class="menu-categories">
+                <button class="category-btn active" data-category="obroci">Obroci</button>
+                <button class="category-btn" data-category="sendvici">Sendviči</button>
+                <button class="category-btn" data-category="corbe">Čorbe</button>
+                <button class="category-btn" data-category="salate">Salate</button>
+                <button class="category-btn" data-category="prilozi">Prilozi</button>
+                <button class="category-btn" data-category="napitci">Napitci</button>
+            </div>
+
+            <div class="menu-items">
+                <!-- Obroci -->
+                <div class="menu-category active" id="obroci">
+                    <div class="menu-grid">
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/pileci-wrap.webp" alt="Pileći wrap" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pileći wrap</h3>
+                                <p>Socni pileći wrap sa svežim povrćem</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/pohovana-piletina-obrok.webp" alt="Pohovana piletina obrok" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pohovana piletina obrok</h3>
+                                <p>Hrskava pohovana piletina sa prilozima</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/pileca-karadjordjeva-obrok.webp" alt="Pileća karađorđeva obrok" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pileća karađorđeva obrok</h3>
+                                <p>Tradicionalna karađorđeva sa pilećim mesom</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/svinjski-pohovani-obrok.webp" alt="Svinjski pohovani obrok" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Svinjski pohovani obrok</h3>
+                                <p>Sočno svinjsko meso u pohovanom omotu</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/boranija-sa-piletinom-obrok.webp" alt="Boranija sa piletinom obrok" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Boranija sa piletinom obrok</h3>
+                                <p>Sveža boranija sa tanko iseckanom piletinom</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/pasulj-obrok.webp" alt="Pasulj obrok" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pasulj obrok</h3>
+                                <p>Tradicionalni srpski pasulj</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/pasulj-sa-kobasicom-obrok.webp" alt="Pasulj sa kobasicom obrok" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pasulj sa kobasicom obrok</h3>
+                                <p>Pasulj sa domaćom kobasicom</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/pastrmka-obrok.webp" alt="Pastrmka obrok" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pastrmka obrok</h3>
+                                <p>Sveža pečena pastrmka</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/muckalica-obrok.webp" alt="Mućkalica obrok" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Mućkalica obrok</h3>
+                                <p>Tradicionalna mućkalica sa jajima</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/pohovan-kackavalj-obrok.webp" alt="Pohovan kačkavalj obrok" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pohovan kačkavalj obrok</h3>
+                                <p>Hrskavi pohovani kačkavalj</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="obroci">
+                            <div class="menu-image">
+                                <img src="img/kobasica-obrok.webp" alt="Kobasica obrok" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Kobasica obrok</h3>
+                                <p>Pečena domaća kobasica</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Sendvici -->
+                <div class="menu-category" id="sendvici">
+                    <div class="menu-grid">
+                        <div class="menu-card" data-category="sendvici">
+                            <div class="menu-image">
+                                <img src="img/pohovano-belo-sendvic.webp" alt="Pohovano belo sendvič" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pohovano belo sendvič</h3>
+                                <p>Klasičan sendvič sa pohovanim belim mesom</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="sendvici">
+                            <div class="menu-image">
+                                <img src="img/pohovan-kackavalj-sendvic.webp" alt="Pohovan kačkavalj sendvič" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pohovan kačkavalj sendvič</h3>
+                                <p>Topli kačkavalj u pohovanom sendviču</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="sendvici">
+                            <div class="menu-image">
+                                <img src="img/svinjska-becka-sendvic.webp" alt="Svinjska bečka sendvič" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Svinjska bečka sendvič</h3>
+                                <p>Sočna svinjska bečka snicla</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Corbe -->
+                <div class="menu-category" id="corbe">
+                    <div class="menu-grid">
+                        <div class="menu-card" data-category="corbe">
+                            <div class="menu-image">
+                                <img src="img/teleca-corba.webp" alt="Teleća čorba" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Teleća čorba</h3>
+                                <p>Jaka i ukusna teleća čorba</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="corbe">
+                            <div class="menu-image">
+                                <img src="img/pileca-corba.webp" alt="Pileća čorba" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pileća čorba</h3>
+                                <p>Blaga i ukusna pileća čorba</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Salate -->
+                <div class="menu-category" id="salate">
+                    <div class="menu-grid">
+                        <div class="menu-card" data-category="salate">
+                            <div class="menu-image">
+                                <img src="img/cezar-salata.webp" alt="Cezar salata" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Cezar salata</h3>
+                                <p>Sveža cezar salata sa pilećim mesom</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="salate">
+                            <div class="menu-image">
+                                <img src="img/pileca-salata.webp" alt="PILEĆA SALATA" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>PILEĆA SALATA</h3>
+                                <p>Sveža salata sa grill pilećim mesom</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="salate">
+                            <div class="menu-image">
+                                <img src="img/sopska.webp" alt="Šopska" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Šopska</h3>
+                                <p>Tradicionalna šopska salata</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="salate">
+                            <div class="menu-image">
+                                <img src="img/cvekla.webp" alt="Cvekla" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Cvekla</h3>
+                                <p>Sveža pečena cvekla</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="salate">
+                            <div class="menu-image">
+                                <img src="img/kupus-salata.webp" alt="Kupus salata" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Kupus salata</h3>
+                                <p>Sveža kupus salata</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Prilozi -->
+                <div class="menu-category" id="prilozi">
+                    <div class="menu-grid">
+                        <div class="menu-card" data-category="prilozi">
+                            <div class="menu-image">
+                                <img src="img/pomfrit.webp" alt="Pomfrit" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pomfrit</h3>
+                                <p>Zlatni i hrskavi pomfrit</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="prilozi">
+                            <div class="menu-image">
+                                <img src="img/pekarski-krompir.webp" alt="Pekarski krompir" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pekarski krompir</h3>
+                                <p>Pečeni krompir sa začinima</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="prilozi">
+                            <div class="menu-image">
+                                <img src="img/pire-krompir.webp" alt="Pire krompir" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pire krompir</h3>
+                                <p>Mešav pire krompir</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="prilozi">
+                            <div class="menu-image">
+                                <img src="img/trilece.webp" alt="Trileće" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Trileće</h3>
+                                <p>Tradicionalno srpsko trileće</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="prilozi">
+                            <div class="menu-image">
+                                <img src="img/orasnice-2kom.webp" alt="Orasnice 2kom" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Orasnice 2kom</h3>
+                                <p>Sveže pečene orasnice</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Napitci -->
+                <div class="menu-category" id="napitci">
+                    <div class="menu-grid">
+                        <div class="menu-card" data-category="napitci">
+                            <div class="menu-image">
+                                <img src="img/knjaz-milos-voda-0.5l.webp" alt="Knjaz Miloš voda" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Knjaz Miloš voda 0.5l</h3>
+                                <p>Sveža prirodna mineralna voda</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="napitci">
+                            <div class="menu-image">
+                                <img src="img/7up-0.33.webp" alt="7up" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>7up 0.33</h3>
+                                <p>Osvežavajući 7up</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="napitci">
+                            <div class="menu-image">
+                                <img src="img/mirinda-0.33.webp" alt="Mirinda" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Mirinda 0.33</h3>
+                                <p>Slatka i osvežavajuća mirinda</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="napitci">
+                            <div class="menu-image">
+                                <img src="img/biter-evervess-0.33.webp" alt="Biter Evervess" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Biter Evervess 0.33</h3>
+                                <p>Klasični biter evervess</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="napitci">
+                            <div class="menu-image">
+                                <img src="img/aqua-0.5.webp" alt="Aqua" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Aqua 0.5</h3>
+                                <p>Prirodna mineralna voda</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="napitci">
+                            <div class="menu-image">
+                                <img src="img/guarana-0.25.webp" alt="Guarana" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Guarana 0.25</h3>
+                                <p>Energijska guarana</p>
+                            </div>
+                        </div>
+                        <div class="menu-card" data-category="napitci">
+                            <div class="menu-image">
+                                <img src="img/pepsi-max-0.33.webp" alt="Pepsi max" loading="lazy">
+                            </div>
+                            <div class="menu-info">
+                                <h3>Pepsi max 0.33</h3>
+                                <p>Pepsi max bez šećera</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="about fade-in" id="about">
+        <div class="container">
+            <div class="about-content">
+                <h2>O Nama</h2>
+                <p>Viljuškica je mesto gde se tradicija susreće sa savremenim. Naša priča počinje sa ljubavlju prema srpskoj kuhinji i željom da svakom gostu pružimo autentičan doživljaj.</p>
+                <p>Koristimo samo najkvalitetnije sastojke, domaće proizvode i tradicionalne recepte koji se prenosisu sa generacije na generaciju. Svako jelo je pripremljeno sa pažnjom i posvećenošću.</p>
+                <div class="about-values">
+                    <div class="value-item">
+                        <i class="fas fa-award"></i>
+                        <h4>Kvalitet</h4>
+                        <p>Samo najbolji sastojci</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-users"></i>
+                        <h4>Porodica</h4>
+                        <p>Atmosfera kao kod kuće</p>
+                    </div>
+                    <div class="value-item">
+                        <i class="fas fa-leaf"></i>
+                        <h4>Tradicija</h4>
+                        <p>Recepti iz bake kuhinje</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Delivery Section -->
+    <section class="delivery fade-in" id="delivery">
+        <div class="container">
+            <h2>Naručite Dostavu</h2>
+            <p>Tradicionalni ukusi stižu na vaša vrata!</p>
+            <div class="delivery-grid">
+                <a href="https://wolt.com/en/srb/nis/restaurant/viljuskica" target="_blank"
+                    class="btn-delivery wolt-bg">
+                    <i class="fas fa-motorcycle"></i> Naruči na Wolt-u
+                </a>
+                <a href="https://glovoapp.com/sr/rs/nis/stores/village-rajkova-nis" target="_blank"
+                    class="btn-delivery glovo-bg">
+                    <i class="fas fa-bicycle"></i> Naruči na Glovo-u
+                </a>
+                <a href="https://misterd.rs/place/viljuskica-rajkova-dostava" target="_blank"
+                    class="btn-delivery misterd-bg">
+                    <i class="fas fa-car"></i> Naruči na Mister D
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact fade-in" id="contact">
+        <div class="container">
+            <h2>Kontakt & Lokacija</h2>
+            <div class="contact-container">
+                <div class="contact-info">
+                    <p style="margin-bottom: 3rem;">Dođite i osetite domaću atmosferu!</p>
+
+                    <div>
+                        <h3>Adresa</h3>
+                        <p>Kazandžijsko Sokače BB, Niš 18000</p>
+                    </div>
+
+                    <div>
+                        <h3>Telefon</h3>
+                        <p><a href="tel:0654038941" style="color: inherit; text-decoration: none;">065 4038941</a></p>
+                    </div>
+
+                    <div>
+                        <h3>Radno Vreme</h3>
+                        <p>Pon - Sub: 8:30 AM–10 PM<br>Ned: Zatvoreno</p>
+                    </div>
+                </div>
+
+                <div class="map-container">
+                    <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2959.5193945197598!2d21.8957891760581!3d43.3178400740495!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x4755b1e521e140e1:0x2fe545e67e1f98bf!2sVilju%C5%A1kica+Rajkova!5e1!3m2!1sen!2srs!4v1769358569040!5m2!1sen!2srs" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-grid">
+                <div>
+                    <a href="#" class="logo">
+                        <img src="viljuskica-logo.avif" alt="Viljuškica Logo">
+                    </a>
+                    <p style="margin-top: 1.5rem;">Gde tradicija susreće ukus.</p>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/viljuskica.rs/?hl=en" target="_blank"><i
+                                class="fab fa-instagram"></i></a>
+                        <a href="https://www.facebook.com/viljuskica/?locale=sr_RS" target="_blank"><i
+                                class="fab fa-facebook-f"></i></a>
+                    </div>
+                </div>
+
+                <div>
+                    <h3>Navigacija</h3>
+                    <ul class="footer-links">
+                        <li><a href="#hero">Početna</a></li>
+                        <li><a href="#menu">Meni</a></li>
+                        <li><a href="#about">O nama</a></li>
+                        <li><a href="#contact">Kontakt</a></li>
+                    </ul>
+                </div>
+
+                <div>
+                    <h3>Dostava</h3>
+                    <ul class="footer-links">
+                        <li><a href="https://wolt.com/en/srb/nis/restaurant/viljuskica" target="_blank">Wolt</a>
+                        </li>
+                        <li><a href="https://glovoapp.com/sr/rs/nis/stores/village-rajkova-nis" target="_blank">Glovo</a>
+                        </li>
+                        <li><a href="https://misterd.rs/place/viljuskica-rajkova-dostava" target="_blank">Mister D</a></li>
+                    </ul>
+                </div>
+            </div>
+
+            <div style="text-align: center; color: #444; font-size: 13px; margin-top: 3rem;">
+                &copy; 2026 VILJUŠKICA. Sva prava zadržana.<br>
+                <div style="margin-top: 10px; opacity: 0.8;">
+                    Napravio <a href="https://amplifybusiness.pro" target="_blank"
+                        style="color: inherit; text-decoration: none;">amplifybusiness.pro</a> <br>
+                    Instagram: <a href="https://www.instagram.com/pojacajbiznis" target="_blank"
+                        style="color: inherit; text-decoration: none;">instagram.com/pojacajbiznis</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script>
+        // Sticky Header
+        window.addEventListener('scroll', () => {
+            const header = document.getElementById('main-header');
+            if (window.scrollY > 50) {
+                header.classList.add('scrolled');
+            } else {
+                header.classList.remove('scrolled');
+            }
+        });
+
+        // Mobile Menu
+        const hamburger = document.getElementById('hamburger');
+        const navMenu = document.getElementById('nav-menu').querySelector('ul');
+
+        hamburger.addEventListener('click', () => {
+            navMenu.classList.toggle('active');
+            hamburger.querySelector('i').classList.toggle('fa-bars');
+            hamburger.querySelector('i').classList.toggle('fa-times');
+            document.getElementById('main-header').classList.toggle('menu-active');
+        });
+
+        // Close menu on link click
+        navMenu.querySelectorAll('a').forEach(link => {
+            link.addEventListener('click', () => {
+                navMenu.classList.remove('active');
+                hamburger.querySelector('i').classList.add('fa-bars');
+                hamburger.querySelector('i').classList.remove('fa-times');
+                document.getElementById('main-header').classList.remove('menu-active');
+            });
+        });
+
+        // Category Filtering
+        const categoryBtns = document.querySelectorAll('.category-btn');
+        const menuCategories = document.querySelectorAll('.menu-category');
+        const menuCards = document.querySelectorAll('.menu-card');
+
+        categoryBtns.forEach(btn => {
+            btn.addEventListener('click', () => {
+                const category = btn.dataset.category;
+
+                categoryBtns.forEach(b => b.classList.remove('active'));
+                btn.classList.add('active');
+
+                menuCategories.forEach(cat => {
+                    cat.classList.remove('active');
+                    if (cat.id === category) {
+                        cat.classList.add('active');
+                    }
+                });
+            });
+        });
+
+        // Animations
+        const observer = new IntersectionObserver((entries) => {
+            entries.forEach(entry => {
+                if (entry.isIntersecting) {
+                    entry.target.classList.add('appear');
+                }
+            });
+        }, { threshold: 0.1 });
+
+        document.querySelectorAll('.fade-in').forEach(sec => observer.observe(sec));
+    </script>
+</body>
+
+</html>

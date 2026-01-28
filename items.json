@@ -1,0 +1,272 @@
+{
+    "item_0": {
+        "key": "pileci-wrap",
+        "name": "Pileći wrap",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/d9459070-c6fc-11ed-97bb-7ec666248a8e_0_02_05_5e0a7486ff54b37a6a32c5e643d12cd9ecf2a9134ff3fcc2a2b4d8071bb9f5e4_2c098099eebed62d.jpeg",
+        "desc": ""
+    },
+    "item_1": {
+        "key": "pohovano-belo-sendvic",
+        "name": "Pohovano belo sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/196bed0e-d33c-11eb-bdd2-625bbc0e5f91_ab8a7518__1_.jpeg",
+        "desc": ""
+    },
+    "item_2": {
+        "key": "pohovana-piletina-obrok",
+        "name": "Pohovana piletina obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/bbd2c716-84e4-11ec-a8ae-0e5ddb471a13_obrok_pohovana_piletina.jpeg",
+        "desc": ""
+    },
+    "item_3": {
+        "key": "teleca-corba",
+        "name": "Teleća čorba",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/bb879ff8-0689-11ed-ba8a-9ebda3c4760b_teleca_corbica.jpeg",
+        "desc": ""
+    },
+    "item_4": {
+        "key": "cezar-salata",
+        "name": "Cezar salata",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/5ad0f9c8-0686-11ed-afb4-765076ae9728_screenshot_2022_07_18_124232.jpeg",
+        "desc": ""
+    },
+    "item_5": {
+        "key": "pileca-karadjordjeva-obrok",
+        "name": "Pileća karađorđeva obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/3be84098-84e5-11ec-9f98-8a497fbca8e7_obrok_pileca_karadjordjeva.jpeg",
+        "desc": ""
+    },
+    "item_6": {
+        "key": "pasulj-obrok",
+        "name": "Pasulj obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/97565366-068b-11ed-9233-8a6db101fb2f_pasulj.jpeg",
+        "desc": ""
+    },
+    "item_7": {
+        "key": "pasulj-sa-kobasicom-obrok",
+        "name": "Pasulj sa kobasicom obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/66387818-068b-11ed-8943-6aa3da665554_pasulj_sa_kobasicom.jpeg",
+        "desc": ""
+    },
+    "item_8": {
+        "key": "pohovan-kackavalj-sendvic",
+        "name": "Pohovan kačkavalj sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/e88fa388-d33b-11eb-9721-22296a1c76af_ab8a7552__1_.jpeg",
+        "desc": ""
+    },
+    "item_9": {
+        "key": "trilece",
+        "name": "Trileće",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/c72945ee-3e35-11ed-93cf-5e1ffe5ec617_koh.jpeg",
+        "desc": ""
+    },
+    "item_10": {
+        "key": "sopska",
+        "name": "Šopska",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/47c0996e-0687-11ed-ab4c-665e15b33f3e_sopska_salata__6_.jpeg",
+        "desc": ""
+    },
+    "item_11": {
+        "key": "svinjska-becka-sendvic",
+        "name": "Svinjska bečka sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/63721980-84e6-11ec-9436-f21332e66f58_sendvic_svinjska_becka_snicla.jpeg",
+        "desc": ""
+    },
+    "item_12": {
+        "key": "pileca-corba",
+        "name": "Pileća čorba",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/ac026d60-0689-11ed-a884-161896fc2599_pileca_corba.jpeg",
+        "desc": ""
+    },
+    "item_13": {
+        "key": "teleca-corba",
+        "name": "Teleća čorba",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/bb879ff8-0689-11ed-ba8a-9ebda3c4760b_teleca_corbica.jpeg",
+        "desc": ""
+    },
+    "item_14": {
+        "key": "pileci-wrap",
+        "name": "Pileći wrap",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/d9459070-c6fc-11ed-97bb-7ec666248a8e_0_02_05_5e0a7486ff54b37a6a32c5e643d12cd9ecf2a9134ff3fcc2a2b4d8071bb9f5e4_2c098099eebed62d.jpeg",
+        "desc": ""
+    },
+    "item_15": {
+        "key": "pohovana-piletina-obrok",
+        "name": "Pohovana piletina obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/bbd2c716-84e4-11ec-a8ae-0e5ddb471a13_obrok_pohovana_piletina.jpeg",
+        "desc": ""
+    },
+    "item_16": {
+        "key": "svinjski-pohovani-obrok",
+        "name": "Svinjski pohovani obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/d03a9634-84e4-11ec-963b-86b67ffefab3_obrok_svinjska_becka_snicla.jpeg",
+        "desc": ""
+    },
+    "item_17": {
+        "key": "pileca-karadjordjeva-obrok",
+        "name": "Pileća karađorđeva obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/3be84098-84e5-11ec-9f98-8a497fbca8e7_obrok_pileca_karadjordjeva.jpeg",
+        "desc": ""
+    },
+    "item_18": {
+        "key": "boranija-sa-piletinom-obrok",
+        "name": "Boranija sa piletinom obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/4945cb02-068b-11ed-9770-c225b3696d37_boranija_sa_piletinom.jpeg",
+        "desc": ""
+    },
+    "item_19": {
+        "key": "pasulj-sa-kobasicom-obrok",
+        "name": "Pasulj sa kobasicom obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/66387818-068b-11ed-8943-6aa3da665554_pasulj_sa_kobasicom.jpeg",
+        "desc": ""
+    },
+    "item_20": {
+        "key": "pasulj-obrok",
+        "name": "Pasulj obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/97565366-068b-11ed-9233-8a6db101fb2f_pasulj.jpeg",
+        "desc": ""
+    },
+    "item_21": {
+        "key": "pastrmka-obrok",
+        "name": "Pastrmka obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/a732b61c-068b-11ed-9c06-3ebf04299c37_pastrmka.jpeg",
+        "desc": ""
+    },
+    "item_22": {
+        "key": "muckalica-obrok",
+        "name": "Mućkalica obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/cae72124-068b-11ed-a07e-4e3ba299c58e_boranija.jpeg",
+        "desc": ""
+    },
+    "item_23": {
+        "key": "pohovan-kackavalj-obrok",
+        "name": "Pohovan kačkavalj obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/e88fa388-d33b-11eb-9721-22296a1c76af_ab8a7552__1_.jpeg",
+        "desc": ""
+    },
+    "item_24": {
+        "key": "kobasica-obrok",
+        "name": "Kobasica obrok",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/f27029ce-56cc-11ee-89e8-eac7b5b224f2_kobasica_obrok.jpg",
+        "desc": ""
+    },
+    "item_25": {
+        "key": "pohovan-kackavalj-sendvic",
+        "name": "Pohovan kačkavalj sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/e88fa388-d33b-11eb-9721-22296a1c76af_ab8a7552__1_.jpeg",
+        "desc": ""
+    },
+    "item_26": {
+        "key": "pohovano-belo-sendvic",
+        "name": "Pohovano belo sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/196bed0e-d33c-11eb-bdd2-625bbc0e5f91_ab8a7518__1_.jpeg",
+        "desc": ""
+    },
+    "item_27": {
+        "key": "svinjska-becka-sendvic",
+        "name": "Svinjska bečka sendvič",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/63721980-84e6-11ec-9436-f21332e66f58_sendvic_svinjska_becka_snicla.jpeg",
+        "desc": ""
+    },
+    "item_28": {
+        "key": "cezar-salata",
+        "name": "Cezar salata",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/5ad0f9c8-0686-11ed-afb4-765076ae9728_screenshot_2022_07_18_124232.jpeg",
+        "desc": ""
+    },
+    "item_29": {
+        "key": "pileca-salata",
+        "name": "PILEĆA SALATA",
+        "img": "https://imageproxy.wolt.com/assets/673dbd8fa12ddd4b5f4686da",
+        "desc": ""
+    },
+    "item_30": {
+        "key": "sopska",
+        "name": "Šopska",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/47c0996e-0687-11ed-ab4c-665e15b33f3e_sopska_salata__6_.jpeg",
+        "desc": ""
+    },
+    "item_31": {
+        "key": "cvekla",
+        "name": "Cvekla",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/58a3880e-0687-11ed-8cf1-e6f170e3ab8e_cvekla.jpeg",
+        "desc": ""
+    },
+    "item_32": {
+        "key": "kupus-salata",
+        "name": "Kupus salata",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/ba84fb54-068a-11ed-8b17-02c41d0e851f_kupus_salata__2_.jpeg",
+        "desc": ""
+    },
+    "item_33": {
+        "key": "pomfrit",
+        "name": "Pomfrit",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/03783ac8-fe6d-11eb-abc3-8e2271ef065f_pomfrit__2_.jpeg",
+        "desc": ""
+    },
+    "item_34": {
+        "key": "pekarski-krompir",
+        "name": "Pekarski krompir",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/783c624c-0689-11ed-875f-665e15b33f3e_pekarski_krompir.jpeg",
+        "desc": ""
+    },
+    "item_35": {
+        "key": "pire-krompir",
+        "name": "Pire krompir",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/8de11b06-0689-11ed-8f4e-6672bb3ed16b_pire_krompir.jpeg",
+        "desc": ""
+    },
+    "item_36": {
+        "key": "trilece",
+        "name": "Trileće",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/c72945ee-3e35-11ed-93cf-5e1ffe5ec617_koh.jpeg",
+        "desc": ""
+    },
+    "item_37": {
+        "key": "orasnice-2kom",
+        "name": "Orasnice 2kom",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/eccf10ee-3e35-11ed-96ba-96d9ae558d15_orasnica.jpeg",
+        "desc": ""
+    },
+    "item_38": {
+        "key": "knjaz-milos-voda-0.5l",
+        "name": "Knjaz Miloš voda 0.5l",
+        "img": "https://imageproxy.wolt.com/menu/menu-images/60cc69271b33d91c563d5849/578b31c6-d33c-11eb-a965-22269ac9d80f_knjaz_milos_0.5l_500x500.jpeg",
+        "desc": ""
+    },
+    "item_39": {
+        "key": "7up-0.33",
+        "name": "7up 0.33",
+        "img": "https://imageproxy.wolt.com/assets/68bea8d01c12e2ac1ceb5b58",
+        "desc": ""
+    },
+    "item_40": {
+        "key": "mirinda-0.33",
+        "name": "Mirinda 0.33",
+        "img": "https://imageproxy.wolt.com/assets/68bea8ef1c12e2ac1ceb5b67",
+        "desc": ""
+    },
+    "item_41": {
+        "key": "biter-evervess-0.33",
+        "name": "Biter Evervess 0.33",
+        "img": "https://imageproxy.wolt.com/assets/68bea91742da1c20b8c2a873",
+        "desc": ""
+    },
+    "item_42": {
+        "key": "aqua-0.5",
+        "name": "Aqua 0.5",
+        "img": "https://imageproxy.wolt.com/assets/68bea93342da1c20b8c2a878",
+        "desc": ""
+    },
+    "item_43": {
+        "key": "guarana-0.25",
+        "name": "Guarana 0.25",
+        "img": "https://imageproxy.wolt.com/assets/68bea95342da1c20b8c2a881",
+        "desc": ""
+    },
+    "item_44": {
+        "key": "pepsi-max-0.33",
+        "name": "Pepsi max 0.33",
+        "img": "https://imageproxy.wolt.com/assets/68bea96e42da1c20b8c2a889",
+        "desc": ""
+    }
+}
